@@ -1,0 +1,430 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    overflow-x: hidden;
+    /* отлключение горизантального ползунка */
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+a{
+    text-decoration: none; /*для того чтобы убрать нижнее подчеркивание на сссылках*/
+}
+
+img{
+    max-width: 100%;
+}
+
+.weper{
+    min-height: 100vh; /* теперь фон точно во весь экран */
+    background: linear-gradient(180deg, rgb(0, 0, 0), rgb(29, 16, 0));
+    color: white;
+}
+
+
+.contaner{
+    width: 1400px;
+    margin: 0 auto;
+}
+
+header{
+    padding: 50px;
+}
+
+header.logo{
+    text-transform: uppercase; /*текст в верхнем регистре*/
+    font-size: 29px; /*рвзмер шрифта*/
+    font-weight: 800px; /*жирность*/
+}
+
+header nav{
+    float: right;
+    /* позиционирование в право  */
+    width: 50%;
+}
+
+header nav ul{
+    list-style: none;
+    /* стандатрное отображение списка */
+    display: flex;
+    justify-content: space-between;
+    /* раскинуть на всю ширину */ 
+}
+
+header nav ul li{
+    display: inline-block;
+}
+
+header nav ul li a{
+    color: white;
+}
+
+header nav ul li:not(.active):not(.btn) a :hover{
+    border-bottom: 5px solid #DC7000;
+}
+
+header nav ul li.btn a, .email .section button{
+    background: #DC7000;
+    padding: 9px 17px;
+    border-radius: 5px;
+    /* скругление */
+}
+
+header nav ul li.btn a:hover, .email .section button:hover{
+    background-color: #da8830;
+}
+
+.hero{
+    padding-bottom: 100px;
+}
+
+.hero-info{
+    width: 532px ;
+    padding-top: 70px;
+}
+
+.hero-info h2{
+    color: #E87D0E;
+    font-size: 20px;
+    font-weight: 600px;
+}
+
+.hero-info h1{
+    font-size: 50px;
+    font-weight: 600px;
+     margin: 30px;
+}
+
+.hero-info p{
+    font-weight: 500px;
+    line-height: 170%;
+    /* Высота между строчками */
+    margin: 30px;
+}
+
+.hero-info .button{
+    background: #FA8305;
+    color: white;
+    border-radius: 50px;
+    padding: 15px 30px;
+    border: 0;
+    /* обводка */
+    transition: all 500ms ease;
+    /* скорость и эфект */
+}
+
+.hero-info .button:hover{
+    cursor: pointer;
+    /* активный курсор */
+    transform: scale(1.1);
+    
+}
+
+div .tranding {
+    padding-top: 50px;
+}
+
+.trand h3{
+    font-weight: 600;
+    font-size: 31px;
+}
+
+.tranding .see-all{
+    color: white;
+    background: rgb(16, 16, 16);
+    border-radius: 5px;
+    padding: 10px 19px;
+    float: right;
+    /* выравнивание по правому краю */
+    transition: all 500ms ease;
+}
+
+.tranding .see-all:hover, .projects{
+    transform: scale(1.1);
+}
+
+
+.block2{
+    width: 200px;
+    height: 50px;
+    transition: all 500ms ease;
+}
+
+.block2:hover{
+    transform: scale(1.1);
+
+}
+
+.block3{
+    width: 200px;
+    height: 50px;
+    transition: all 500ms ease;
+
+}
+
+.block3:hover{
+    transform: scale(1.1);
+
+}
+
+.block{
+    width: 200px;
+    height: 50px;
+    transition: all 500ms ease;
+   
+}
+.block:hover{
+    transform: scale(1.1);
+    
+}
+
+.block4{
+    width: 200px;
+    height: 50px;
+    transition: all 500ms ease;
+}
+
+.block4:hover{
+    transform: scale(1.1);
+    
+}
+
+.tranding .game{
+    display: flex;
+    justify-content: space-between;
+    /* все это чтобы растянуть на весь экран */
+    width: 100%;
+    padding: 50px 0px;
+}
+.contaner-text2{
+    color: white;
+    font-weight: 600;
+    font-size: 35px;
+    padding: 50px 0px;
+    text-align: center;
+    /* расположение текста по центру */
+    width: 800px;
+    margin-top: 300px;
+    margin-left: 400px;
+    
+}
+
+.contaner-baner{
+    color: white;
+    padding: 80px 0px ;
+
+}
+
+.contaner-baner h3{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    margin-left: 40px;
+}
+
+.contaner-baner p{
+    line-height: 170%;
+    /* интервал между строками */
+    margin-bottom: 30px;
+    width: 550px;
+    margin-left: 40px;
+}
+
+.contaner-baner img{
+    border-radius: 5px;
+    width: 50%;
+    height: 80%;
+    margin-bottom: 30px ;
+    margin-left: 25%;
+    margin-top: 30px;
+}
+
+.featar{
+    color: white;
+    background: url('/img/Group\ 87.png') no-repeat center center fixed /*фиксированное изображение*/; 
+    background-size: cover;
+    padding: 80px 0px;
+}
+.featar h3{
+   margin-bottom: 20px;
+   max-width: 700px;;
+   text-align: center;
+   margin-left: auto;
+   margin-right: auto;
+   /* ВАЖНО!!!!!!! */
+   font-size: 30px;
+   font-weight: 600px;
+}
+
+.featar p {
+  margin-bottom: 20px;
+   max-width: 700px;;
+   text-align: center;
+   margin-left: auto;
+   margin-right: auto;  
+}
+
+/*можно использовать как шаблон*/
+/*----------------------------*/
+.featar .info{
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /*для перехода на новые ряды*/
+}
+
+.featar .info .blocke{
+    text-align: center;
+    width: 20%;
+    margin: 30px 2%;
+}
+/*----------------------------*/
+
+.featar .info .blocke img{
+    margin-bottom: 15px;
+}
+
+.projects{
+    padding: 100px 0;
+}
+
+.projects h3{
+    font-size: 30px;
+    text-align: center;
+}
+
+.projects p{
+    margin: 40px 0;
+    text-align: center;
+}
+
+.projects .imges{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+}
+
+.projects .see-all{
+    float: none;
+    width: 60px;
+    text-align: center;
+    margin-left: 49%;
+    transition: all 500ms ease;
+    color: white;
+    background: rgb(16, 16, 16);
+    border-radius: 5px;
+    padding: 10px 19px;
+    /* выравнивание по правому краю */
+    transition: all 500ms ease;
+
+}
+
+.email{
+    padding-bottom: 120px;
+}
+
+.email h3{
+    margin-top: 60px;
+    font-size: 30px;
+}
+
+.email .section{
+    background: #1C140F;
+    margin-top: 30px;
+    border-radius: 10px;
+    padding: 40px 3%;
+    width: 94%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* он располагает мои элементы по центру */
+
+}
+
+.email .section h4{
+    font-size: 30px;
+    font-weight: 500;
+    /* 500 medium */
+
+}
+
+.email .section p{
+    width: 500px;
+
+}
+
+.email .section input{
+    background: #fff;
+    outline: none;
+    /* чтобы убрать подсветку при наведении */
+    border: 0px;
+    border-radius: 5px;
+    width: 380px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    padding: 20px 30px;
+    position: relative;
+    right: -98px;
+    z-index: 1; 
+    /* первый слой */
+    padding-right: 120px;
+    /* это для того чтобы текст следовал, не выходил за кнопку */
+}
+
+
+.email .section input::placeholder{
+    color: #898989;
+}
+
+.email .section button{
+    color: #fff;
+    border: 0;
+    cursor: pointer;
+    /* активный курсор */
+    padding: 13px 17px;
+    transition: all 500ms ease;
+    position: relative;
+    z-index: 2;
+    /* второй слой */
+}
+
+footer{
+    background: #070707;
+    color: #fff;
+    padding: 50px 0;
+}
+
+footer .blocks{
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .logo{
+    font-weight: 900;
+    font-size: 25px;
+}
+
+.footertext{
+    width: 300px;
+    margin: 20px 0;
+    margin-bottom: 50px;
+}
+
+footer li{
+    list-style: none;
+    /* убрать точки у li */
+}
+
+.footerp{
+    padding-top: 60px;
+    text-align: center;
+}
